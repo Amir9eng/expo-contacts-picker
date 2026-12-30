@@ -17,13 +17,23 @@
     "react-native",
     "expo",
     "expo-contacts-picker",
-    "ExpoContactsPicker"
+    "ExpoContactsPicker",
+    "expo-module",
+    "contacts",
+    "contact-picker",
+    "select-contact",
+    "pick-contact",
+    "phone-number",
+    "CNContactPickerViewController",
+    "android-17",
+    "no-permission",
+    "privacy"
   ],
   "repository": "https://github.com/Amir9eng/expo-contacts-picker",
   "bugs": {
     "url": "https://github.com/Amir9eng/expo-contacts-picker/issues"
   },
-  "author": "Amir9eng <57006331+Amir9eng@users.noreply.github.com> (https://github.com/Amir9eng)",
+  "author": "amirmukhtar (https://github.com/Amir9eng)",
   "license": "MIT",
   "homepage": "https://github.com/Amir9eng/expo-contacts-picker#readme",
   "dependencies": {},
