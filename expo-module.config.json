@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["ExpoContactsPickerModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.contactspicker.ExpoContactsPickerModule"]
+  }
+}

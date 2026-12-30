@@ -1,0 +1,14 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "expo-contacts-picker": [
+        "../src/index.ts"
+      ],
+      "expo-contacts-picker/*": [
+        "../src/*"
+      ]
+    }
+  }
+}
